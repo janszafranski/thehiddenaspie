@@ -2,6 +2,20 @@
  "feeds": {
   "current-scientific-research.html": [
    {
+    "title": "A Gene on the X Chromosome Could Help Explain Why Autism Is More Often Diagnosed in Males",
+    "url": "a-gene-on-the-x-chromosome-could-help-explain-why-autism-is-more-often-diagnosed-in-males.html",
+    "date": "2026-11-26",
+    "excerpt": "Scientists are investigating ZFX, a transcription factor carried on the X chromosome, as one piece of the puzzle behind the longstanding observation that autism is diagnosed far more often in males. The theory is that having two X chromosomes may confer some buffering, explaining why autistic traits",
+    "image": "images/A-Gene-on-the-X-Chromosome-Could-Help-Ex.png"
+   },
+   {
+    "title": "Repetitive Behaviours in Autistic Children May Serve a Self-Regulation Purpose",
+    "url": "repetitive-behaviours-in-autistic-children-may-serve-a-self-regulation-purpose.html",
+    "date": "2026-11-19",
+    "excerpt": "A longitudinal Finnish study followed autistic children aged 3\u20136 and found that many showed lower heart-rate variability \u2014 a marker linked to how well the body manages stress \u2014 compared to peers without autism. Importantly, the researchers suggest that the repetitive and restricted behaviours so oft",
+    "image": "images/Repetitive-Behaviours-in-Autistic-Childr.jpg"
+   },
+   {
     "title": "Autistic brains differ most in the individual, not the average",
     "url": "autistic-brains-differ-most-in-the-individual-not-the-average.html",
     "date": "2026-11-17",
