@@ -2,6 +2,27 @@
  "feeds": {
   "current-scientific-research.html": [
    {
+    "title": "Brain Connectivity Patterns in Autism Vary by Age and Sex, Large Study Finds",
+    "url": "brain-connectivity-patterns-in-autism-vary-by-age-and-sex-large-study-finds.html",
+    "date": "2026-12-02",
+    "excerpt": "A large fMRI study drawing on data from more than 800 individuals found that brain connectivity patterns associated with autism's social characteristics differ meaningfully by both age and sex. Published in BMC Psychiatry, the research found that the link between brain synchrony and social symptom s",
+    "image": "images/Brain-Connectivity-Patterns-in-Autism-Va.png"
+   },
+   {
+    "title": "Autistic Teens Show Different Patterns of Digital Engagement, Gaming Study Suggests",
+    "url": "autistic-teens-show-different-patterns-of-digital-engagement-gaming-study-suggests.html",
+    "date": "2026-12-01",
+    "excerpt": "Research published in JAMA Pediatrics found that autistic teenagers score higher on measures of problematic video game use compared with their non-autistic peers, though overall daily screen time was similar. The same autistic teens actually spent less time on social media and video chatting, pointi",
+    "image": "images/Autistic-Teens-Show-Different-Patterns-o.jpg"
+   },
+   {
+    "title": "Autistic Brains Are Far More Individually Diverse Than We Realised, Study Finds",
+    "url": "autistic-brains-are-far-more-individually-diverse-than-we-realised-study-finds.html",
+    "date": "2026-11-28",
+    "excerpt": "A University of Iowa study found that autistic adults show far greater brain-activity diversity among themselves than previously thought. While autistic and non-autistic brains process the same film scenes in broadly similar ways on average, autistic individuals vary much more from one another in th",
+    "image": "images/Autistic-Brains-Are-Far-More-Individuall.webp"
+   },
+   {
     "title": "A Gene on the X Chromosome Could Help Explain Why Autism Is More Often Diagnosed in Males",
     "url": "a-gene-on-the-x-chromosome-could-help-explain-why-autism-is-more-often-diagnosed-in-males.html",
     "date": "2026-11-26",
