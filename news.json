@@ -2,6 +2,27 @@
  "feeds": {
   "current-scientific-research.html": [
    {
+    "title": "A Misbehaving Robot Dog Helps Autistic Children Practise Adapting to the Unexpected",
+    "url": "a-misbehaving-robot-dog-helps-autistic-children-practise-adapting-to-the-unexpected.html",
+    "date": "2026-12-02",
+    "excerpt": "Researchers at the University of Maryland have been exploring an imaginative approach to helping autistic children build flexibility: a robot dog that sometimes behaves in unexpected ways during play, giving children a low-stakes opportunity to practise adapting to change. The pilot involved one fam",
+    "image": "images/A-Misbehaving-Robot-Dog-Helps-Autistic-C.jpg"
+   },
+   {
+    "title": "Food Insecurity During Pregnancy Linked to Higher Rates of Neurodevelopmental Diagnoses",
+    "url": "food-insecurity-during-pregnancy-linked-to-higher-rates-of-neurodevelopmental-diagnoses.html",
+    "date": "2026-12-02",
+    "excerpt": "A large study published in JAMA Network Open has found that children whose mothers experienced food insecurity during pregnancy were more likely to receive autism and other neurodevelopmental diagnoses later in childhood. Crucially, children whose mothers received food assistance during pregnancy di",
+    "image": "images/Food-Insecurity-During-Pregnancy-Linked.jpg"
+   },
+   {
+    "title": "Major Study More Than Triples the Number of Autism-Linked Genes",
+    "url": "major-study-more-than-triples-the-number-of-autism-linked-genes.html",
+    "date": "2026-12-02",
+    "excerpt": "A landmark analysis of exome sequences from more than 62,000 autistic people has identified 253 genes linked to de novo variants associated with autism \u2014 more than triple the number previously confirmed. The findings give researchers a much richer map of the genetic landscape underlying autism, high",
+    "image": "images/Major-Study-More-Than-Triples-the-Number.png"
+   },
+   {
     "title": "Brain Connectivity Patterns in Autism Vary by Age and Sex, Large Study Finds",
     "url": "brain-connectivity-patterns-in-autism-vary-by-age-and-sex-large-study-finds.html",
     "date": "2026-12-02",
