@@ -2,6 +2,13 @@
  "feeds": {
   "current-scientific-research.html": [
    {
+    "title": "Pangenome Study Uncovers New Variants in Autism-Linked Genes",
+    "url": "pangenome-study-uncovers-new-variants-in-autism-linked-genes.html",
+    "date": "2026-12-10",
+    "excerpt": "Researchers used a pangenome approach drawing on participants from Africa, the Middle East, and South and Central Asia to discover nearly 40,000 previously unrecorded structural variants, including deletions in autism-associated genes GRIN2A and ARID1B. Long-read sequencing of 211 participants \u2014 125",
+    "image": "images/Pangenome-Study-Uncovers-New-Variants-in.png"
+   },
+   {
     "title": "A Misbehaving Robot Dog Helps Autistic Children Practise Adapting to the Unexpected",
     "url": "a-misbehaving-robot-dog-helps-autistic-children-practise-adapting-to-the-unexpected.html",
     "date": "2026-12-02",
