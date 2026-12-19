@@ -13,6 +13,18 @@ a.obj{color:inherit;text-decoration:none}
 /* Paragraph studio: space before/after, first-line and block indent (unset = 0, no change). */
 .obj-text p,.obj-text li{margin-top:var(--p-sb,0);padding-left:var(--p-pl,0);text-indent:var(--p-ti,0)}
 .obj-text p{margin-bottom:calc(var(--pg,.6)*1em + var(--p-sa,0px))}
+/* A heading level carries a default look: the frame's own size times the type
+   scale, as em so it follows the frame rather than a fixed pixel count. The
+   editor writes the same scale inline, so this is what a heading falls back to
+   once that inline size is cleared, and what an imported heading uses (JAN-688). */
+.obj-text :is(h1,h2,h3,h4,h5,h6),.obj-artistic :is(h1,h2,h3,h4,h5,h6),.obj-button :is(h1,h2,h3,h4,h5,h6){margin:0 0 calc(var(--pg,.6)*1em);font-weight:700;line-height:1.2}
+.obj-text h1,.obj-artistic h1,.obj-button h1{font-size:2em}
+.obj-text h2,.obj-artistic h2,.obj-button h2{font-size:1.6em}
+.obj-text h3,.obj-artistic h3,.obj-button h3{font-size:1.35em}
+.obj-text h4,.obj-artistic h4,.obj-button h4{font-size:1.15em}
+.obj-text h5,.obj-artistic h5,.obj-button h5{font-size:1em}
+.obj-text h6,.obj-artistic h6,.obj-button h6{font-size:.9em}
+.obj-text :is(h1,h2,h3,h4,h5,h6):last-child{margin-bottom:0}
 .obj-artistic{white-space:nowrap}
 .obj-button{display:flex;flex-direction:column;justify-content:center}
 .obj-picture img{width:100%;height:100%;display:block}
@@ -42,6 +54,12 @@ font:14px/1.4 Arial,sans-serif;text-align:center;opacity:0;visibility:hidden;tra
 .obj-nav .sub a:hover,.obj-nav .sub a:focus{background:rgba(0,0,0,.06)}
 /* Open the drop-down on hover AND on keyboard focus (so Tab reaches the sub-pages). */
 .obj-nav .nv:hover>.sub,.obj-nav .nv:focus-within>.sub{display:block}
+/* The LAST item's drop-down hangs from its right edge instead of its left, so a
+   submenu wider than the button it belongs to cannot run off the right edge of a
+   narrow window (forum §4g, t858). Horizontal bars only: a vertical bar's items
+   are already the full width of the bar, and in the phone sidebar .sub is
+   position:static, so neither of those can overflow sideways. */
+.obj-nav:not(.v) .nv:last-child>.sub{left:auto;right:0}
 .nav-pills a.on{background:var(--na);color:var(--nai);border-radius:999px}
 .nav-underline a.on{box-shadow:inset 0 -2px 0 var(--na)}
 .nav-tabs>.nv>a{background:rgba(0,0,0,.06);border-radius:6px}
@@ -146,7 +164,7 @@ background:rgba(0,0,0,.4);color:#fff;font-size:26px;line-height:1;cursor:pointer
 .pf-overlay .pf-close{position:absolute;top:10px;right:14px;border:0;background:transparent;font-size:28px;line-height:1;cursor:pointer;color:#888}
 .pf-overlay .pf-close:hover{color:#222}
 .pf-overlay label{display:block;margin-bottom:4px}
-.pf-overlay input,.pf-overlay textarea{display:block;width:100%;font:inherit;padding:9px 11px;margin:4px 0 12px;border:1px solid #c9d1d6;border-radius:6px}
+.pf-overlay input,.pf-overlay textarea,.pf-overlay select{display:block;width:100%;font:inherit;padding:9px 11px;margin:4px 0 12px;border:1px solid #c9d1d6;border-radius:6px}
 .pf-overlay textarea{height:96px;resize:vertical}
 .pf-overlay button[type=submit]{font:inherit;font-weight:700;padding:11px 24px;border:0;border-radius:6px;background:var(--pfacc,#2a7d6b);color:#fff;cursor:pointer}
 /* --- Back to top floating button --- */
@@ -257,15 +275,31 @@ background:rgba(0,0,0,.4);color:#fff;font-size:26px;line-height:1;cursor:pointer
 .obj-portfolio .pg-item:hover img{transform:scale(1.05)}
 .obj-portfolio .pg-title{padding:8px 4px 2px;font-weight:600}
 @media(prefers-reduced-motion:reduce){.obj-portfolio .pg-item,.obj-portfolio .pg-item img{transition:none}}
-/* PayPal buy / donate button — PayPal's own hosted-button form, posted to paypal.com. */
-.obj-paypal{display:flex;align-items:center;justify-content:center}
-.obj-paypal .pp-btn{display:inline-flex;align-items:center;gap:7px;cursor:pointer;border:0;border-radius:6px;
-font:inherit;font-weight:700;font-size:16px;padding:11px 22px;line-height:1;width:100%;height:100%;justify-content:center}
-.obj-paypal .pp-btn .pp-logo{font-style:italic;font-weight:800}
-.obj-paypal .pp-buy{background:#ffc439;color:#111;border:1px solid #e0a800}
-.obj-paypal .pp-buy:hover{background:#f5bb2e}
-.obj-paypal .pp-donate{background:#0070ba;color:#fff}
-.obj-paypal .pp-donate:hover{background:#005ea6}
+/* Product / payment button — PayPal's own hosted-button form posted to paypal.com, or a
+   Stripe Payment Link / Square checkout link. The option dropdowns sit above the button
+   and wrap, so a product with a size and a colour is taller than a bare button.
+   The container class is `obj-paypal` on all three because the publisher derives it from
+   the object's type id, and that is still `paypal`: renaming the type would orphan the
+   object in every site saved before it grew a processor choice. Which processor it is
+   shows in the modifier class beside it, and in the wordmark on the button itself. */
+.obj-paypal{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;align-content:center;gap:8px}
+.obj-paypal .pay-btn{display:inline-flex;align-items:center;gap:7px;cursor:pointer;border:0;border-radius:6px;
+font:inherit;font-weight:700;font-size:16px;padding:11px 22px;line-height:1;width:100%;height:100%;
+justify-content:center;text-decoration:none}
+/* With option dropdowns the button shares the box with them, so it stops filling the height. */
+.obj-paypal.pay-rows .pay-btn{height:auto;flex:0 0 100%}
+.obj-paypal .pay-btn .pay-mark{font-style:italic;font-weight:800}
+.obj-paypal .pay-buy{background:#ffc439;color:#111;border:1px solid #e0a800}
+.obj-paypal .pay-buy:hover{background:#f5bb2e}
+.obj-paypal .pay-donate{background:#0070ba;color:#fff}
+.obj-paypal .pay-donate:hover{background:#005ea6}
+.obj-paypal .pay-opt{display:inline-flex;align-items:center;gap:6px;font:inherit;font-size:14px}
+.obj-paypal .pay-opt select{font:inherit;padding:5px 7px;border:1px solid #c9d1d6;border-radius:5px;background:#fff}
+.obj-paypal .pay-optname{font-weight:600}
+.obj-paypal-stripe .pay-buy{background:#635bff;color:#fff;border:1px solid #4f46e5}
+.obj-paypal-stripe .pay-buy:hover{background:#564fd8}
+.obj-paypal-square .pay-buy{background:#006aff;color:#fff;border:1px solid #0057d1}
+.obj-paypal-square .pay-buy:hover{background:#0059d6}
 /* Scroll-into-view animations (opt-in per object). A shared IntersectionObserver adds
    .in when the element scrolls into view; prefers-reduced-motion disables all of it. */
 [data-animate]{opacity:0;transition:opacity .7s ease,transform .7s ease;will-change:opacity,transform}
@@ -281,8 +315,16 @@ font:inherit;font-weight:700;font-size:16px;padding:11px 22px;line-height:1;widt
 .obj-table tr:first-child td{background:var(--th);font-weight:700}
 .obj-form{display:flex;flex-direction:column;gap:4px}
 .obj-form label{display:block}
-.obj-form input,.obj-form textarea{display:block;width:100%;font:inherit;padding:8px 10px;margin:4px 0 10px;border:1px solid #c9d1d6;border-radius:6px;background:#fff;color:#222}
+.obj-form input,.obj-form textarea,.obj-form select{display:block;width:100%;font:inherit;padding:8px 10px;margin:4px 0 10px;border:1px solid #c9d1d6;border-radius:6px;background:#fff;color:#222}
 .obj-form textarea{height:84px;resize:vertical}
+/* The styled upload button: the real input[type=file] keeps the click and the
+   keyboard, and ::file-selector-button is the part browsers let us paint. */
+.obj-form input[type=file],.pf-overlay input[type=file]{padding:6px;cursor:pointer}
+.obj-form input[type=file]::file-selector-button,.pf-overlay input[type=file]::file-selector-button{font:inherit;font-weight:700;margin-right:10px;padding:7px 16px;border:0;border-radius:5px;background:var(--na,var(--pfacc,#2a7d6b));color:#fff;cursor:pointer}
+.obj-form input[type=file]:disabled,.pf-overlay input[type=file]:disabled{opacity:.6;cursor:not-allowed}
+.obj-form .fm-note,.pf-overlay .fm-note{display:block;margin:-6px 0 10px;font-size:.82em;opacity:.75}
+.obj-form label.fm-check,.pf-overlay label.fm-check{display:flex;align-items:center;gap:8px;margin:4px 0 10px}
+.obj-form label.fm-check input,.pf-overlay label.fm-check input{display:inline-block;width:auto;margin:0;flex:none}
 .obj-form button{align-self:flex-start;font:inherit;font-weight:700;padding:10px 20px;border:0;border-radius:6px;background:var(--na);color:#fff;cursor:pointer}
 .obj-search{display:flex;gap:8px;align-items:stretch}
 .obj-search input{flex:1;min-width:0;font:inherit;padding:8px 12px;border:1px solid #c9d1d6;border-radius:6px;background:#fff;color:#222}
