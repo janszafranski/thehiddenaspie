@@ -335,6 +335,33 @@ justify-content:center;text-decoration:none}
 .obj-vimeo iframe{display:block;width:100%;height:100%;border:0}
 .obj-map{overflow:hidden;background:#e8eaed}
 .obj-map iframe{display:block;width:100%;height:100%;border:0}
+.obj-map .wc-map-pins{margin:0;padding:12px 16px;list-style:none;font:13px/1.5 -apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;color:#2b2b2b}
+.obj-map .wc-map-pins li{margin:0 0 7px}
+.obj-map .wc-map-pins b{display:block}
+.obj-map .wc-map-pins .wc-cap{opacity:.8}
+.obj-map.wc-live{cursor:grab;touch-action:none;background:#e8eaed}
+.obj-map.wc-live:active{cursor:grabbing}
+/* Off-screen, not display:none, so the pin names and captions stay readable to a
+   screen reader once the script has replaced the list with the drawn map. */
+.obj-map.wc-live .wc-map-pins{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;padding:0;margin:-1px}
+.obj-map .wc-tiles{position:absolute;inset:0;overflow:hidden}
+.obj-map .wc-tiles img{position:absolute;width:256px;height:256px;max-width:none;display:block;user-select:none;-webkit-user-drag:none}
+.obj-map .wc-pin{position:absolute;width:0;height:0;z-index:2}
+.obj-map .wc-pin i{position:absolute;left:-9px;top:-25px;width:18px;height:18px;border:2px solid #fff;border-radius:50% 50% 50% 0;transform:rotate(-45deg);background:#d93025;box-shadow:0 1px 3px rgba(0,0,0,.45)}
+/* Always visible, not hover-only: naming the places is the point, and hover is a thing
+   a phone does not have. pointer-events:none so a label never eats a drag. */
+.obj-map .wc-bub{position:absolute;left:11px;bottom:4px;width:max-content;max-width:210px;padding:6px 9px;border-radius:5px;background:#fff;color:#2b2b2b;font:13px/1.35 -apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;box-shadow:0 2px 9px rgba(0,0,0,.35);pointer-events:none;z-index:3}
+/* A pin near an edge would have its label clipped off by the frame, so the label swaps
+   to the inward side. The script sets these, because only it knows where a pin landed. */
+.obj-map .wc-bub.wc-l{left:auto;right:11px}
+.obj-map .wc-bub.wc-d{bottom:auto;top:6px}
+.obj-map .wc-bub b{display:block}
+.obj-map .wc-bub span{display:block;opacity:.8;font-size:.9em}
+.obj-map .wc-zoom{position:absolute;right:8px;top:8px;z-index:4;display:flex;flex-direction:column;gap:3px}
+.obj-map .wc-zoom button{width:28px;height:28px;padding:0;border:0;border-radius:3px;background:#fff;color:#2b2b2b;font:700 17px/1 -apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;box-shadow:0 1px 3px rgba(0,0,0,.35);cursor:pointer}
+.obj-map .wc-map-credit{position:absolute;right:0;bottom:0;z-index:4;padding:1px 5px;background:rgba(255,255,255,.78);font:11px/1.45 -apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif}
+.obj-map .wc-map-credit a{color:#2b2b2b;text-decoration:none}
+.obj-map .wc-map-credit a:hover{text-decoration:underline}
 .obj-lightbox{overflow:hidden;cursor:zoom-in}
 .obj-lightbox img{width:100%;height:100%;display:block}
 #lb-overlay{position:fixed;inset:0;z-index:9999;display:none;align-items:center;justify-content:center;background:rgba(0,0,0,.88);cursor:zoom-out}

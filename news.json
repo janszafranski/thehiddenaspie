@@ -2,11 +2,25 @@
  "feeds": {
   "current-scientific-research.html": [
    {
+    "title": "Sensory processing differences in adults linked to how the brain's networks connect",
+    "url": "sensory-processing-differences-in-adults-linked-to-how-the-brain-s-networks-connect.html",
+    "date": "2026-12-20",
+    "excerpt": "A study of 146 students found that atypical sensory processing was associated with a mix of stronger and weaker connectivity between different sensory brain networks. The research offers a biological window into why everyday sensory experiences can feel so different from person to person.",
+    "image": "images/Sensory-processing-differences-in-adults.jpg"
+   },
+   {
     "title": "New brain imaging study sheds light on why specific phobias are common in autistic children",
     "url": "new-brain-imaging-study-sheds-light-on-why-specific-phobias-are-common-in-autistic-children.html",
     "date": "2026-12-17",
     "excerpt": "Researchers at UC Davis compared brain scans of autistic children with and without a specific phobia, a common form of anxiety, and found differences linked to stronger sensory responses. The team hopes this could eventually help families and clinicians spot anxiety earlier and support children in m",
     "image": "images/New-brain-imaging-study-sheds-light-on-w.jpg"
+   },
+   {
+    "title": "Autistic girls and boys may show different early patterns, study suggests",
+    "url": "autistic-girls-and-boys-may-show-different-early-patterns-study-suggests.html",
+    "date": "2026-12-16",
+    "excerpt": "A Karolinska Institutet study followed 710 children from five months to three years old and found that early responses developed differently in autistic girls compared with autistic boys. The work adds to growing evidence that autism can look different across genders, which may matter for recognitio",
+    "image": "images/Autistic-girls-and-boys-may-show-differe.jpg"
    },
    {
     "title": "Autistic girls and boys show different early sensory patterns, study finds",
@@ -21,6 +35,13 @@
     "date": "2026-12-16",
     "excerpt": "Researchers working with mice switched a gene linked to autism (Shank2) back on in adulthood and saw changes in social behaviour. This is early, preclinical lab work and not a treatment, but it hints that the adult brain may be more adaptable than once thought, which could shape future research into",
     "image": "images/Early-mouse-study-suggests-the-adult-bra.jpg"
+   },
+   {
+    "title": "New brain imaging study sheds light on why some autistic children experience intense phobias",
+    "url": "new-brain-imaging-study-sheds-light-on-why-some-autistic-children-experience-intense-phobias.html",
+    "date": "2026-12-14",
+    "excerpt": "Researchers at UC Davis scanned the brains of autistic children aged 9 to 13 and found that three areas involved in processing sensory information were larger in those who also had a specific phobia. The findings may help explain why anxiety can feel so intense for some autistic young people, and co",
+    "image": "images/New-brain-imaging-study-sheds-light-on-w.jpg"
    },
    {
     "title": "Pangenome Study Uncovers New Variants in Autism-Linked Genes",
